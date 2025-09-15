@@ -1,0 +1,1 @@
+# Invoice Dashboard - Vite + React + Tailwind (Mobile layout)\n\nQuick start:\n1. npm install\n2. npm run dev\n

@@ -1,0 +1,1 @@
+export default function Footer(){return(<footer className='mt-6 text-center text-xs text-gray-400'><div className='py-6'>Sparkonomy<br/><span className='text-gray-300'>sparking the creator economy</span></div></footer>)}
